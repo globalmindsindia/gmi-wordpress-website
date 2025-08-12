@@ -1,0 +1,535 @@
+0000.000 (0) Opened log file at time: Wed, 09 Jul 2025 05:13:04 +0000 on https://www.globalmindsindia.com
+0000.003 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.6 WP: 6.8.1 PHP: 8.0.30 (litespeed, Linux srv810066.hstgr.cloud 5.14.0-503.35.1.el9_5.x86_64 #1 SMP PREEMPT_DYNAMIC Fri Apr 4 05:23:43 EDT 2025 x86_64) MySQL: 10.11.13-MariaDB (max packet size=16777216) WPLANG: en_US Server: LiteSpeed safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 13.2M | 16M) multisite: N openssl: OpenSSL 3.0.7 1 Nov 2022 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.004 (0) Free space on disk containing Updraft's temporary directory: 168270.6 MB
+0000.009 (0) Tasks: Backup files: 1 (schedule: manual) Backup DB: 1 (schedule: manual)
+0000.014 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.020 (0) Set semaphore last lock (fd) time to 2025-07-09 05:13:04
+0000.021 (0) Semaphore lock (fd) complete
+0000.025 (0) Backup run: resumption=0, nonce=1c99e25a457e, file_nonce=1c99e25a457e begun at=1752037984 (0s ago), job type=backup
+0000.027 (0) Scheduling a resumption (1) after 300 seconds (1752038284) in case this run gets aborted
+0000.060 (0) Checking if we have a zip executable available
+0000.062 (0) Testing: /usr/bin/zip
+0000.069 (0) Output: zip warning: binziptest/test.zip not found or empty
+0000.071 (0) Output: adding: binziptest/subdir1/	(in=0) (out=0) (stored 0%)
+0000.072 (0) Output: adding: binziptest/subdir1/subdir2/	(in=0) (out=0) (stored 0%)
+0000.074 (0) Output: adding: binziptest/subdir1/subdir2/test.html	(in=131) (out=107) (deflated 18%)
+0000.075 (0) Output: total bytes=131, compressed=107 -> 18% savings
+0000.085 (0) Output: adding: binziptest/subdir1/subdir2/test2.html	(in=138) (out=113) (deflated 18%)
+0000.099 (0) Output: total bytes=269, compressed=220 -> 18% savings
+0000.105 (0) Working binary zip found: /usr/bin/zip
+0000.113 (0) Zip engine: found/will use a binary zip: /usr/bin/zip
+0000.117 (0) Creation of backups of directories: beginning
+0000.124 (0) Beginning creation of dump of plugins (split every: 400 MB)
+0000.686 (0) Total entities for the zip file: 3712 directories, 11752 files (0 skipped as non-modified), 184 MB
+0000.691 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 100 files added (on-disk size: 0 KB)
+0000.696 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 200 files added (on-disk size: 0 KB)
+0000.700 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 300 files added (on-disk size: 0 KB)
+0000.704 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 400 files added (on-disk size: 0 KB)
+0000.708 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 500 files added (on-disk size: 0 KB)
+0000.711 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 600 files added (on-disk size: 0 KB)
+0000.715 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 700 files added (on-disk size: 0 KB)
+0000.718 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 800 files added (on-disk size: 0 KB)
+0000.722 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 900 files added (on-disk size: 0 KB)
+0000.726 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 1000 files added (on-disk size: 0 KB)
+0000.728 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (22.6 MB, 11752 files batched, 1001 (1001) added so far); re-opening (prior size: 0 KB)
+0002.722 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: size is now: 7.90 MB
+0002.727 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 1100 files added (on-disk size: 8110.7 KB)
+0002.730 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 1200 files added (on-disk size: 8110.7 KB)
+0002.733 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 1300 files added (on-disk size: 8110.7 KB)
+0002.736 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 1400 files added (on-disk size: 8110.7 KB)
+0002.739 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 1500 files added (on-disk size: 8110.7 KB)
+0002.743 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 1600 files added (on-disk size: 8110.7 KB)
+0002.746 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 1700 files added (on-disk size: 8110.7 KB)
+0002.750 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 1800 files added (on-disk size: 8110.7 KB)
+0002.753 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 1900 files added (on-disk size: 8110.7 KB)
+0002.757 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 2000 files added (on-disk size: 8110.7 KB)
+0002.758 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (10.1 MB, 11752 files batched, 1001 (2002) added so far); re-opening (prior size: 8110.7 KB)
+0003.848 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: size is now: 11.10 MB
+0003.854 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 2100 files added (on-disk size: 11376.1 KB)
+0003.859 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 2200 files added (on-disk size: 11376.1 KB)
+0003.862 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 2300 files added (on-disk size: 11376.1 KB)
+0003.866 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 2400 files added (on-disk size: 11376.1 KB)
+0003.870 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 2500 files added (on-disk size: 11376.1 KB)
+0003.874 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 2600 files added (on-disk size: 11376.1 KB)
+0003.877 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 2700 files added (on-disk size: 11376.1 KB)
+0003.880 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 2800 files added (on-disk size: 11376.1 KB)
+0003.883 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 2900 files added (on-disk size: 11376.1 KB)
+0003.887 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 3000 files added (on-disk size: 11376.1 KB)
+0003.889 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (9.9 MB, 11752 files batched, 1001 (3003) added so far); re-opening (prior size: 11376.1 KB)
+0004.948 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: size is now: 16.00 MB
+0004.954 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 3100 files added (on-disk size: 16418.7 KB)
+0004.957 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 3200 files added (on-disk size: 16418.7 KB)
+0004.959 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 3300 files added (on-disk size: 16418.7 KB)
+0004.962 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 3400 files added (on-disk size: 16418.7 KB)
+0004.965 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 3500 files added (on-disk size: 16418.7 KB)
+0004.968 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 3600 files added (on-disk size: 16418.7 KB)
+0004.971 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 3700 files added (on-disk size: 16418.7 KB)
+0004.974 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 3800 files added (on-disk size: 16418.7 KB)
+0004.977 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 3900 files added (on-disk size: 16418.7 KB)
+0004.980 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 4000 files added (on-disk size: 16418.7 KB)
+0004.982 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (17.9 MB, 11752 files batched, 1001 (4004) added so far); re-opening (prior size: 16418.7 KB)
+0006.352 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: size is now: 19.90 MB
+0006.358 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 4100 files added (on-disk size: 20378.4 KB)
+0006.361 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 4200 files added (on-disk size: 20378.4 KB)
+0006.364 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 4300 files added (on-disk size: 20378.4 KB)
+0006.368 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 4400 files added (on-disk size: 20378.4 KB)
+0006.372 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 4500 files added (on-disk size: 20378.4 KB)
+0006.376 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 4600 files added (on-disk size: 20378.4 KB)
+0006.380 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 4700 files added (on-disk size: 20378.4 KB)
+0006.383 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 4800 files added (on-disk size: 20378.4 KB)
+0006.386 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 4900 files added (on-disk size: 20378.4 KB)
+0006.389 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 5000 files added (on-disk size: 20378.4 KB)
+0006.391 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (12.3 MB, 11752 files batched, 1001 (5005) added so far); re-opening (prior size: 20378.4 KB)
+0007.371 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 5100 files added (on-disk size: 23347.1 KB)
+0007.375 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 5200 files added (on-disk size: 23347.1 KB)
+0007.378 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 5300 files added (on-disk size: 23347.1 KB)
+0007.381 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 5400 files added (on-disk size: 23347.1 KB)
+0007.384 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 5500 files added (on-disk size: 23347.1 KB)
+0007.388 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 5600 files added (on-disk size: 23347.1 KB)
+0007.391 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 5700 files added (on-disk size: 23347.1 KB)
+0007.395 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 5800 files added (on-disk size: 23347.1 KB)
+0007.398 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 5900 files added (on-disk size: 23347.1 KB)
+0007.402 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 6000 files added (on-disk size: 23347.1 KB)
+0007.403 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (6.8 MB, 11752 files batched, 1001 (6006) added so far); re-opening (prior size: 23347.1 KB)
+0008.063 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 6100 files added (on-disk size: 26071.4 KB)
+0008.066 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 6200 files added (on-disk size: 26071.4 KB)
+0008.069 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 6300 files added (on-disk size: 26071.4 KB)
+0008.072 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 6400 files added (on-disk size: 26071.4 KB)
+0008.076 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 6500 files added (on-disk size: 26071.4 KB)
+0008.079 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 6600 files added (on-disk size: 26071.4 KB)
+0008.081 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 6700 files added (on-disk size: 26071.4 KB)
+0008.084 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 6800 files added (on-disk size: 26071.4 KB)
+0008.086 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 6900 files added (on-disk size: 26071.4 KB)
+0008.089 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 7000 files added (on-disk size: 26071.4 KB)
+0008.090 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (10.2 MB, 11752 files batched, 1001 (7007) added so far); re-opening (prior size: 26071.4 KB)
+0008.850 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 7100 files added (on-disk size: 27561.6 KB)
+0008.854 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 7200 files added (on-disk size: 27561.6 KB)
+0008.858 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 7300 files added (on-disk size: 27561.6 KB)
+0008.862 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 7400 files added (on-disk size: 27561.6 KB)
+0008.866 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 7500 files added (on-disk size: 27561.6 KB)
+0008.869 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 7600 files added (on-disk size: 27561.6 KB)
+0008.872 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 7700 files added (on-disk size: 27561.6 KB)
+0008.875 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 7800 files added (on-disk size: 27561.6 KB)
+0008.878 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 7900 files added (on-disk size: 27561.6 KB)
+0008.881 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 8000 files added (on-disk size: 27561.6 KB)
+0008.881 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (22.5 MB, 11752 files batched, 1001 (8008) added so far); re-opening (prior size: 27561.6 KB)
+0010.749 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 8100 files added (on-disk size: 30316.2 KB)
+0010.753 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 8200 files added (on-disk size: 30316.2 KB)
+0010.756 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 8300 files added (on-disk size: 30316.2 KB)
+0010.760 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 8400 files added (on-disk size: 30316.2 KB)
+0010.763 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 8500 files added (on-disk size: 30316.2 KB)
+0010.766 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 8600 files added (on-disk size: 30316.2 KB)
+0010.769 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 8700 files added (on-disk size: 30316.2 KB)
+0010.773 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 8800 files added (on-disk size: 30316.2 KB)
+0010.775 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 8900 files added (on-disk size: 30316.2 KB)
+0010.779 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 9000 files added (on-disk size: 30316.2 KB)
+0010.781 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (8.1 MB, 11752 files batched, 1001 (9009) added so far); re-opening (prior size: 30316.2 KB)
+0011.839 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 9100 files added (on-disk size: 32164.8 KB)
+0011.842 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 9200 files added (on-disk size: 32164.8 KB)
+0011.844 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 9300 files added (on-disk size: 32164.8 KB)
+0011.847 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 9400 files added (on-disk size: 32164.8 KB)
+0011.849 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 9500 files added (on-disk size: 32164.8 KB)
+0011.852 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 9600 files added (on-disk size: 32164.8 KB)
+0011.854 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 9700 files added (on-disk size: 32164.8 KB)
+0011.856 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 25 MB added on this batch (25.2 MB, 11752 files batched, 778 (9787) added so far); re-opening (prior size: 32164.8 KB)
+0013.544 (0) A useful amount of data was added after this amount of zip processing: 1.7 s (normalised: 1.7 s, rate: 14733.4 KB/s)
+0013.547 (0) Performance is good - will increase the amount of data we attempt to batch (time=1.7488980293274, normalised_time=1.7375522790428, max_time=13.545313835144, data points known=1, old_max_bytes=26214400, new_max_bytes=122614650)
+0013.550 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 9800 files added (on-disk size: 38358.9 KB)
+0013.553 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 9900 files added (on-disk size: 38358.9 KB)
+0013.556 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 10000 files added (on-disk size: 38358.9 KB)
+0013.559 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 10100 files added (on-disk size: 38358.9 KB)
+0013.562 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 10200 files added (on-disk size: 38358.9 KB)
+0013.565 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 10300 files added (on-disk size: 38358.9 KB)
+0013.568 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 10400 files added (on-disk size: 38358.9 KB)
+0013.571 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 10500 files added (on-disk size: 38358.9 KB)
+0013.574 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 10600 files added (on-disk size: 38358.9 KB)
+0013.579 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 10700 files added (on-disk size: 38358.9 KB)
+0013.582 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (28.3 MB, 11752 files batched, 1001 (10788) added so far); re-opening (prior size: 38358.9 KB)
+0016.242 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: size is now: 45.20 MB
+0016.246 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 10800 files added (on-disk size: 46306 KB)
+0016.248 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 10900 files added (on-disk size: 46306 KB)
+0016.250 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 11000 files added (on-disk size: 46306 KB)
+0016.253 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 11100 files added (on-disk size: 46306 KB)
+0016.256 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 11200 files added (on-disk size: 46306 KB)
+0016.258 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 11300 files added (on-disk size: 46306 KB)
+0016.261 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 11400 files added (on-disk size: 46306 KB)
+0016.263 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 11500 files added (on-disk size: 46306 KB)
+0016.266 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 11600 files added (on-disk size: 46306 KB)
+0016.268 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.tmp: 11700 files added (on-disk size: 46306 KB)
+0017.644 (0) Creating zip file manifest (backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.list-temp.tmp)
+0017.678 (0) Successfully created zip file manifest (size: 1064993)
+0018.046 (0) Created plugins zip (0) - 49551.4 KB in 17.9 s (2765.4 KB/s) (sha1: b0fc244ec8259d9e365eca14b857e985ecd987a6, sha256: a0e0ec88d26e9b8204ba6e1e86897525c05e23970abe49ace7755350eb3e3b76)
+0018.060 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0018.062 (0) No remote despatch: user chose no remote backup service
+0018.063 (0) Recording as successfully uploaded: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip
+0018.066 (0) Deleting zip manifest (backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip.list.tmp)
+0018.069 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0018.070 (0) Number of backup sets in history: 1; groups (db): 1
+0018.071 (0) Examining (for databases) backup set with group_id=0, nonce=d9b1ae885cd8, datestamp=1751350620 (Jul 01 2025 06:17:00)
+0018.071 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0018.073 (0) Number of backup sets in history: 1; groups (files): 1
+0018.075 (0) Examining (for files) backup set with nonce=d9b1ae885cd8, datestamp=1751350620 (Jul 01 2025 06:17:00)
+0018.075 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0018.076 (0) Retain: saving new backup history (sets now: 1) and finishing retain operation
+0018.082 (0) Beginning creation of dump of themes (split every: 400 MB)
+0018.106 (0) Total entities for the zip file: 66 directories, 503 files (0 skipped as non-modified), 14.7 MB
+0018.110 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0018.113 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0018.116 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0018.119 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0018.121 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-themes.zip.tmp: 500 files added (on-disk size: 0 KB)
+0019.149 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-themes.zip.tmp: size is now: 13.20 MB
+0019.157 (0) Creating zip file manifest (backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-themes.zip.list-temp.tmp)
+0019.161 (0) Successfully created zip file manifest (size: 34988)
+0019.267 (0) Created themes zip (0) - 13519.3 KB in 1.2 s (11438.4 KB/s) (sha1: 02c4126f81b18f4ea4ee857cfaa8649bc7e8467f, sha256: 4b532306b738abfdd4be68d2399b0e0e40ab54b46900331ad2bdc9389de798c9)
+0019.271 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0019.273 (0) No remote despatch: user chose no remote backup service
+0019.274 (0) Recording as successfully uploaded: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-themes.zip
+0019.276 (0) Deleting zip manifest (backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-themes.zip.list.tmp)
+0019.277 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0019.279 (0) Number of backup sets in history: 1; groups (db): 1
+0019.279 (0) Examining (for databases) backup set with group_id=0, nonce=d9b1ae885cd8, datestamp=1751350620 (Jul 01 2025 06:17:00)
+0019.279 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0019.280 (0) Number of backup sets in history: 1; groups (files): 1
+0019.281 (0) Examining (for files) backup set with nonce=d9b1ae885cd8, datestamp=1751350620 (Jul 01 2025 06:17:00)
+0019.281 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0019.282 (0) Retain: saving new backup history (sets now: 1) and finishing retain operation
+0019.289 (0) Exclusion option setting (uploads): backup*,*backups,backwpup*,wp-clone,snapshots
+0019.290 (0) Looking for candidates to backup in: /home/www.globalmindsindia.com/public_html/wp-content/uploads
+0019.291 (0) finding files: 2025: adding to list (1)
+0019.292 (0) finding files: elementor: adding to list (2)
+0019.293 (0) finding files: wpo: adding to list (3)
+0019.293 (0) finding files: motopress-appointment: adding to list (4)
+0019.294 (0) finding files: omgf: adding to list (5)
+0019.295 (0) Beginning creation of dump of uploads (split every: 400 MB)
+0019.441 (0) Total entities for the zip file: 25 directories, 3632 files (0 skipped as non-modified), 607.8 MB
+0019.444 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 100 files added (on-disk size: 0 KB)
+0019.447 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 200 files added (on-disk size: 0 KB)
+0019.450 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 300 files added (on-disk size: 0 KB)
+0019.454 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 400 files added (on-disk size: 0 KB)
+0019.458 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 500 files added (on-disk size: 0 KB)
+0019.461 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 600 files added (on-disk size: 0 KB)
+0019.464 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 700 files added (on-disk size: 0 KB)
+0019.468 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 800 files added (on-disk size: 0 KB)
+0019.475 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 116.9 MB added on this batch (117 MB, 3632 files batched, 890 (890) added so far); re-opening (prior size: 0 KB)
+0022.864 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: size is now: 117.10 MB
+0022.869 (0) A useful amount of data was added after this amount of zip processing: 4.1 s (normalised: 4.1 s, rate: 29402.7 KB/s)
+0022.872 (0) Performance is good - will increase the amount of data we attempt to batch (time=4.0733408927917, normalised_time=4.072447618793, max_time=22.86974978447, data points known=1, old_max_bytes=122614650, new_max_bytes=209715200)
+0022.875 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 900 files added (on-disk size: 119885.5 KB)
+0022.878 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 1000 files added (on-disk size: 119885.5 KB)
+0022.881 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 1100 files added (on-disk size: 119885.5 KB)
+0022.884 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 1200 files added (on-disk size: 119885.5 KB)
+0022.887 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 1300 files added (on-disk size: 119885.5 KB)
+0022.890 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 1400 files added (on-disk size: 119885.5 KB)
+0022.893 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 1500 files added (on-disk size: 119885.5 KB)
+0022.897 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 1600 files added (on-disk size: 119885.5 KB)
+0022.900 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 1700 files added (on-disk size: 119885.5 KB)
+0022.903 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 1800 files added (on-disk size: 119885.5 KB)
+0022.908 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (138.6 MB, 3632 files batched, 1001 (1891) added so far); re-opening (prior size: 119885.5 KB)
+0031.922 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: size is now: 254.40 MB
+0031.925 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 1900 files added (on-disk size: 260542.3 KB)
+0031.928 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 2000 files added (on-disk size: 260542.3 KB)
+0031.931 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 2100 files added (on-disk size: 260542.3 KB)
+0031.934 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 2200 files added (on-disk size: 260542.3 KB)
+0031.936 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: 2300 files added (on-disk size: 260542.3 KB)
+0031.937 (0) Adding batch to zip file (UpdraftPlus_BinZip): possibly approaching split limit (133.8 MB, 423 (2314) files added so far); last ratio: 0.9908; re-opening (prior size: 260542.3 KB)
+0039.316 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.tmp: size is now: 388.30 MB
+0039.320 (0) Zip size is at/near split limit (388.3 MB / 400 MB) - bumping index (from: 0)
+0042.424 (0) Creating zip file manifest (backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.list-temp.tmp)
+0042.430 (0) Successfully created zip file manifest (size: 145354)
+0042.435 (0) Created uploads zip (0) - 397588.5 KB in 20 s (19854.5 KB/s) (checksums: sha1: cd82784660a7739a033aa5d1e7704491030f4f14, sha256: 0e4792bdd7167318116ae63e08dd6f64d434ce9fb7bfa8b721f922a4ff8ac6e2)
+0042.441 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0042.442 (0) No remote despatch: user chose no remote backup service
+0042.443 (0) Recording as successfully uploaded: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip
+0042.445 (0) Deleting zip manifest (backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip.list.tmp)
+0042.447 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0042.448 (0) Number of backup sets in history: 1; groups (db): 1
+0042.449 (0) Examining (for databases) backup set with group_id=0, nonce=d9b1ae885cd8, datestamp=1751350620 (Jul 01 2025 06:17:00)
+0042.450 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0042.450 (0) Number of backup sets in history: 1; groups (files): 1
+0042.451 (0) Examining (for files) backup set with nonce=d9b1ae885cd8, datestamp=1751350620 (Jul 01 2025 06:17:00)
+0042.451 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0042.452 (0) Retain: saving new backup history (sets now: 1) and finishing retain operation
+0042.456 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 2.0 seconds have passed since the last write (0 MB, 1 (2315) files added so far); re-opening (prior size: 0 KB)
+0042.468 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.tmp: size is now: 0.00 MB
+0042.474 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.tmp: 2400 files added (on-disk size: 29.7 KB)
+0042.477 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.tmp: 2500 files added (on-disk size: 29.7 KB)
+0042.480 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.tmp: 2600 files added (on-disk size: 29.7 KB)
+0042.483 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.tmp: 2700 files added (on-disk size: 29.7 KB)
+0042.485 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.tmp: 2800 files added (on-disk size: 29.7 KB)
+0042.488 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.tmp: 2900 files added (on-disk size: 29.7 KB)
+0042.490 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.tmp: 3000 files added (on-disk size: 29.7 KB)
+0042.493 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.tmp: 3100 files added (on-disk size: 29.7 KB)
+0042.495 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 200 MB added on this batch (200.7 MB, 3632 files batched, 862 (3177) added so far); re-opening (prior size: 29.7 KB)
+0048.088 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.tmp: size is now: 200.80 MB
+0048.092 (0) A useful amount of data was added after this amount of zip processing: 6.3 s (normalised: 6.3 s, rate: 32637 KB/s)
+0048.095 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.tmp: 3200 files added (on-disk size: 205630.9 KB)
+0048.099 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.tmp: 3300 files added (on-disk size: 205630.9 KB)
+0048.102 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.tmp: 3400 files added (on-disk size: 205630.9 KB)
+0048.105 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.tmp: 3500 files added (on-disk size: 205630.9 KB)
+0048.109 (0) Zip: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.tmp: 3600 files added (on-disk size: 205630.9 KB)
+0051.077 (0) Creating zip file manifest (backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.list-temp.tmp)
+0051.084 (0) Successfully created zip file manifest (size: 96589)
+0052.666 (0) Created uploads zip (1) - 218821.8 KB in 10.2 s (21393.2 KB/s) (sha1: 3e5d868d2869603709df6adf8f2ec6d778594022, sha256: 586dfee971f9fe1f41d6cb3ce5bf55c0c83af6bb54e97ab6219cf37f876bba62)
+0052.670 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0052.672 (0) No remote despatch: user chose no remote backup service
+0052.674 (0) Recording as successfully uploaded: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip
+0052.676 (0) Deleting zip manifest (backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip.list.tmp)
+0052.679 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0052.681 (0) Number of backup sets in history: 1; groups (db): 1
+0052.681 (0) Examining (for databases) backup set with group_id=0, nonce=d9b1ae885cd8, datestamp=1751350620 (Jul 01 2025 06:17:00)
+0052.682 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0052.684 (0) Number of backup sets in history: 1; groups (files): 1
+0052.685 (0) Examining (for files) backup set with nonce=d9b1ae885cd8, datestamp=1751350620 (Jul 01 2025 06:17:00)
+0052.685 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0052.686 (0) Retain: saving new backup history (sets now: 1) and finishing retain operation
+0052.692 (0) No backup of mu-plugins: excluded by user's options
+0052.695 (0) Beginning backup of other directories found in the content directory (index: 0)
+0052.696 (0) Exclusion option setting (others): upgrade,cache,updraft,backup*,*backups,mysql.sql,debug.log
+0052.698 (0) Looking for candidates to backup in: /home/www.globalmindsindia.com/public_html/wp-content
+0052.699 (0) finding files: index.php: adding to list (1)
+0052.700 (0) finding files: plugins: skipping: this is the plugins directory
+0052.701 (0) finding files: themes: skipping: this is the themes directory
+0052.702 (0) finding files: uploads: skipping: this is the uploads directory
+0052.704 (0) finding files: upgrade: skipping: excluded by options
+0052.705 (0) finding files: ai1wm-backups: skipping: excluded by options (glob)
+0052.706 (0) finding files: updraft: skipping: this is the updraft directory
+0052.708 (0) finding files: upgrade-temp-backup: adding to list (2)
+0052.710 (0) finding files: wf-licensing.log: adding to list (3)
+0052.711 (0) finding files: advanced-cache.php: adding to list (4)
+0052.713 (0) finding files: cache: skipping: excluded by options
+0052.714 (0) finding files: w3tc-config: adding to list (5)
+0052.718 (0) Total entities for the zip file: 2 directories, 5 files (0 skipped as non-modified), 1.1 MB
+0052.753 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-others.zip.tmp: size is now: 0.00 MB
+0052.757 (0) Creating zip file manifest (backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-others.zip.list-temp.tmp)
+0052.759 (0) Successfully created zip file manifest (size: 164)
+0052.763 (0) Created others zip (0) - 17.2 KB in 0 s (371.8 KB/s) (sha1: 9d32e15c592441d3896bda4078ce5d3696e74b4f, sha256: c93274f5dcb5b2c520978d282460ad78fd543b493f6f904039b941b8928d0c94)
+0052.768 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0052.768 (0) No remote despatch: user chose no remote backup service
+0052.770 (0) Recording as successfully uploaded: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-others.zip
+0052.772 (0) Deleting zip manifest (backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-others.zip.list.tmp)
+0052.775 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0052.777 (0) Number of backup sets in history: 1; groups (db): 1
+0052.778 (0) Examining (for databases) backup set with group_id=0, nonce=d9b1ae885cd8, datestamp=1751350620 (Jul 01 2025 06:17:00)
+0052.778 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0052.779 (0) Number of backup sets in history: 1; groups (files): 1
+0052.781 (0) Examining (for files) backup set with nonce=d9b1ae885cd8, datestamp=1751350620 (Jul 01 2025 06:17:00)
+0052.781 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0052.783 (0) Retain: saving new backup history (sets now: 1) and finishing retain operation
+0052.793 (0) Saving backup status to database (elements: 9)
+0052.800 (0) Beginning creation of database dump (WordPress DB)
+0052.802 (0) SQL compatibility mode is: ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
+0052.807 (0) Testing potential mysqldump binary: /usr/bin/mysqldump
+0052.862 (0) Output: /*M!999999\- enable the sandbox mode */ \n/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;\n/*!40103 SET TIME_ZONE='+00:00' */;\n/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;\n/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;\n/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;\n/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;\nDROP TABLE IF EXISTS `wp_options`;\n/*!40101 SET @saved_cs_client     = @@character_set_client */;\n/*!4010 (truncated - 1499 bytes total)
+0052.864 (0) Working binary mysqldump found: /usr/bin/mysqldump
+0052.888 (0) Table wp_options: Total expected rows (via COUNT): 376
+0052.890 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0052.954 (0) Table wp_options: Rows added in this batch (next record: 14183): 369 (uncompressed bytes in this segment=1740913) in 0.07 seconds
+0052.962 (0) Table wp_options: finishing file(s) (2, 368.9 KB)
+0052.970 (0) Table wp_users: Total expected rows (via COUNT): 1
+0052.972 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0052.975 (0) Table wp_users: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1210) in 0.01 seconds
+0052.981 (0) Table wp_users: finishing file(s) (2, 0.6 KB)
+0052.989 (0) Table wp_usermeta: Total expected rows (via COUNT): 29
+0052.990 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0052.994 (0) Table wp_usermeta: Rows added in this batch (next record: 29): 29 (uncompressed bytes in this segment=4479) in 0.01 seconds
+0053.001 (0) Table wp_usermeta: finishing file(s) (2, 2.1 KB)
+0053.011 (0) Table wp_commentmeta: Total expected rows (via COUNT): 0
+0053.017 (0) Table wp_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=634) in 0.01 seconds
+0053.024 (0) Table wp_commentmeta: finishing file(s) (2, 0.4 KB)
+0053.030 (0) Table wp_comments: Total expected rows (via COUNT): 0
+0053.033 (0) Table wp_comments: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1466) in 0.01 seconds
+0053.039 (0) Table wp_comments: finishing file(s) (2, 0.5 KB)
+0053.046 (0) Table wp_e_notes: Total expected rows (via COUNT): 0
+0053.048 (0) Table wp_e_notes: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1885) in 0.00 seconds
+0053.053 (0) Table wp_e_notes: finishing file(s) (2, 0.7 KB)
+0053.057 (0) Table wp_e_notes_users_relations: Total expected rows (via COUNT): 0
+0053.058 (0) Table wp_e_notes_users_relations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=852) in 0.00 seconds
+0053.063 (0) Table wp_e_notes_users_relations: finishing file(s) (2, 0.4 KB)
+0053.070 (0) Table wp_links: Total expected rows (via COUNT): 0
+0053.073 (0) Table wp_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1027) in 0.00 seconds
+0053.079 (0) Table wp_links: finishing file(s) (2, 0.5 KB)
+0053.608 (0) Table wp_postmeta: Total expected rows (approximate): 3139
+0054.422 (0) Table wp_postmeta: Rows added in this batch (next record: 31282): 3778 (uncompressed bytes in this segment=39861507) in 1.34 seconds
+0054.429 (0) Table wp_postmeta: finishing file(s) (2, 4265.4 KB)
+0054.825 (0) Table wp_posts: Total expected rows (via COUNT): 742
+0055.410 (0) Table wp_posts: Rows added in this batch (next record: 3462): 742 (uncompressed bytes in this segment=22083608) in 0.98 seconds
+0055.417 (0) Table wp_posts: finishing file(s) (2, 3920.2 KB)
+0055.424 (0) Table wp_term_relationships: Total expected rows (approximate): 137
+0055.431 (0) Table wp_term_relationships: Rows added in this batch (next record: 100000): 137 (uncompressed bytes in this segment=2702) in 0.01 seconds
+0055.439 (0) Table wp_term_relationships: finishing file(s) (2, 0.8 KB)
+0055.447 (0) Table wp_term_taxonomy: Total expected rows (via COUNT): 9
+0055.449 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0055.456 (0) Table wp_term_taxonomy: Rows added in this batch (next record: 9): 9 (uncompressed bytes in this segment=1206) in 0.01 seconds
+0055.467 (0) Table wp_term_taxonomy: finishing file(s) (2, 0.5 KB)
+0055.479 (0) Table wp_termmeta: Total expected rows (via COUNT): 0
+0055.484 (0) Table wp_termmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=607) in 0.01 seconds
+0055.491 (0) Table wp_termmeta: finishing file(s) (2, 0.4 KB)
+0055.498 (0) Table wp_terms: Total expected rows (via COUNT): 9
+0055.500 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0055.506 (0) Table wp_terms: Rows added in this batch (next record: 9): 9 (uncompressed bytes in this segment=943) in 0.01 seconds
+0055.515 (0) Table wp_terms: finishing file(s) (2, 0.5 KB)
+0055.517 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_appointments
+0055.520 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_categories
+0055.521 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_customer_appointments
+0055.523 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_customers
+0055.526 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_holidays
+0055.529 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_log
+0055.531 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_mailing_campaigns
+0055.532 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_mailing_list_recipients
+0055.565 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_mailing_lists
+0055.568 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_mailing_queue
+0055.569 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_news
+0055.570 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_notifications
+0055.571 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_notifications_queue
+0055.574 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_orders
+0055.576 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_payments
+0055.578 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_schedule_item_breaks
+0055.580 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_sent_notifications
+0055.582 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_series
+0055.588 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_services
+0055.590 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_sessions
+0055.592 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_shop
+0055.594 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_sms_log
+0055.596 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_staff
+0055.597 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_staff_schedule_items
+0055.599 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_staff_services
+0055.600 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_stats
+0055.602 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_bookly_sub_services
+0055.603 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_commentmeta
+0055.604 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_comments
+0055.605 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_e_events
+0055.606 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_e_notes
+0055.607 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_e_notes_users_relations
+0055.609 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_e_submissions
+0055.610 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_e_submissions_actions_log
+0055.612 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_e_submissions_values
+0055.613 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_links
+0055.614 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_mpa_customers
+0055.616 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_options
+0055.617 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_postmeta
+0055.618 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_posts
+0055.619 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_site_mail_logs
+0055.620 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_site_mail_statuses
+0055.622 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_site_mail_suppressions
+0055.623 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_term_relationships
+0055.623 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_term_taxonomy
+0055.626 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_termmeta
+0055.628 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_terms
+0055.629 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_tm_taskmeta
+0055.631 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_tm_tasks
+0055.632 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_usermeta
+0055.633 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_users
+0055.634 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_wbk_appointments
+0055.636 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_wbk_cancelled_appointments
+0055.638 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_wbk_coupons
+0055.639 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_wbk_days_on_off
+0055.641 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_wbk_email_templates
+0055.642 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_wbk_gg_calendars
+0055.643 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_wbk_locked_time_slots
+0055.645 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_wbk_pricing_rules
+0055.646 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_wbk_service_categories
+0055.647 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_wbk_services
+0055.650 (0) Skipping table (lacks our prefix (wp_)): marxdk_wp_wpo_404_detector
+0055.662 (0) Table wp_e_events: Total expected rows (via COUNT): 0
+0055.666 (0) Table wp_e_events: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=511) in 0.01 seconds
+0055.673 (0) Table wp_e_events: finishing file(s) (2, 0.3 KB)
+0055.681 (0) Table wp_e_submissions: Total expected rows (via COUNT): 15
+0055.682 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0055.685 (0) Table wp_e_submissions: Rows added in this batch (next record: 15): 15 (uncompressed bytes in this segment=8339) in 0.01 seconds
+0055.689 (0) Table wp_e_submissions: finishing file(s) (2, 1.9 KB)
+0055.694 (0) Table wp_e_submissions_actions_log: Total expected rows (via COUNT): 15
+0055.696 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0055.699 (0) Table wp_e_submissions_actions_log: Rows added in this batch (next record: 15): 15 (uncompressed bytes in this segment=3261) in 0.01 seconds
+0055.704 (0) Table wp_e_submissions_actions_log: finishing file(s) (2, 0.8 KB)
+0055.712 (0) Table wp_e_submissions_values: Total expected rows (via COUNT): 83
+0055.713 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0055.716 (0) Table wp_e_submissions_values: Rows added in this batch (next record: 83): 83 (uncompressed bytes in this segment=4695) in 0.01 seconds
+0055.722 (0) Table wp_e_submissions_values: finishing file(s) (2, 2 KB)
+0055.733 (0) Table wp_tm_taskmeta: Total expected rows (approximate): 2468
+0055.749 (0) Table wp_tm_taskmeta: Rows added in this batch (next record: 2492): 2492 (uncompressed bytes in this segment=403706) in 0.02 seconds
+0055.759 (0) Table wp_tm_taskmeta: finishing file(s) (2, 17 KB)
+0055.766 (0) Table wp_tm_tasks: Total expected rows (approximate): 2570
+0055.800 (0) Table wp_tm_tasks: Rows added in this batch (next record: 2492): 2492 (uncompressed bytes in this segment=367639) in 0.04 seconds
+0055.812 (0) Table wp_tm_tasks: finishing file(s) (2, 16.1 KB)
+0055.824 (0) Table wp_wpo_404_detector: Total expected rows (via COUNT): 0
+0055.827 (0) Table wp_wpo_404_detector: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=807) in 0.01 seconds
+0055.836 (0) Table wp_wpo_404_detector: finishing file(s) (2, 0.4 KB)
+0055.838 (0) PHP event: code E_WARNING: filemtime(): stat failed for /home/www.globalmindsindia.com/public_html/wp-content/updraft/backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db.gz (line 1923, wp-content/plugins/updraftplus/backup.php)
+0055.841 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_options.table.tmpr14184.gz (1/83/fopen): adding to final database dump
+0055.846 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_options.table.gz (2/83/fopen): adding to final database dump
+0055.848 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_users.table.tmpr2.gz (3/83/fopen): adding to final database dump
+0055.850 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_users.table.gz (4/83/fopen): adding to final database dump
+0055.853 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_usermeta.table.tmpr30.gz (5/83/fopen): adding to final database dump
+0055.854 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_usermeta.table.gz (6/83/fopen): adding to final database dump
+0055.854 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_commentmeta.table.tmpr0.gz (7/83/fopen): adding to final database dump
+0055.855 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_commentmeta.table.gz (8/83/fopen): adding to final database dump
+0055.857 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_comments.table.tmpr0.gz (9/83/fopen): adding to final database dump
+0055.858 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_comments.table.gz (10/83/fopen): adding to final database dump
+0055.862 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_e_notes.table.tmpr0.gz (11/83/fopen): adding to final database dump
+0055.864 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_e_notes.table.gz (12/83/fopen): adding to final database dump
+0055.865 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_e_notes_users_relations.table.tmpr0.gz (13/83/fopen): adding to final database dump
+0055.867 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_e_notes_users_relations.table.gz (14/83/fopen): adding to final database dump
+0055.868 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_links.table.tmpr0.gz (15/83/fopen): adding to final database dump
+0055.869 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_links.table.gz (16/83/fopen): adding to final database dump
+0055.871 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_postmeta.table.tmpr31283.gz (17/83/fopen): adding to final database dump
+0055.926 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_postmeta.table.gz (18/83/fopen): adding to final database dump
+0055.928 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_posts.table.tmpr3463.gz (19/83/fopen): adding to final database dump
+0055.963 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_posts.table.gz (20/83/fopen): adding to final database dump
+0055.966 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_term_relationships.table.tmpr100001.gz (21/83/fopen): adding to final database dump
+0055.967 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_term_relationships.table.gz (22/83/fopen): adding to final database dump
+0055.968 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_term_taxonomy.table.tmpr10.gz (23/83/fopen): adding to final database dump
+0055.969 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_term_taxonomy.table.gz (24/83/fopen): adding to final database dump
+0055.970 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_termmeta.table.tmpr0.gz (25/83/fopen): adding to final database dump
+0055.972 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_termmeta.table.gz (26/83/fopen): adding to final database dump
+0055.974 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_terms.table.tmpr10.gz (27/83/fopen): adding to final database dump
+0055.975 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_terms.table.gz (28/83/fopen): adding to final database dump
+0055.978 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_e_events.table.tmpr0.gz (29/83/fopen): adding to final database dump
+0055.980 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_e_events.table.gz (30/83/fopen): adding to final database dump
+0055.981 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_e_submissions.table.tmpr16.gz (31/83/fopen): adding to final database dump
+0055.988 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_e_submissions.table.gz (32/83/fopen): adding to final database dump
+0055.990 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_e_submissions_actions_log.table.tmpr16.gz (33/83/fopen): adding to final database dump
+0055.992 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_e_submissions_actions_log.table.gz (34/83/fopen): adding to final database dump
+0055.993 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_e_submissions_values.table.tmpr84.gz (35/83/fopen): adding to final database dump
+0055.995 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_e_submissions_values.table.gz (36/83/fopen): adding to final database dump
+0055.997 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_tm_taskmeta.table.tmpr2493.gz (37/83/fopen): adding to final database dump
+0055.999 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_tm_taskmeta.table.gz (38/83/fopen): adding to final database dump
+0056.001 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_tm_tasks.table.tmpr2493.gz (39/83/fopen): adding to final database dump
+0056.002 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_tm_tasks.table.gz (40/83/fopen): adding to final database dump
+0056.003 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_wpo_404_detector.table.tmpr0.gz (41/83/fopen): adding to final database dump
+0056.004 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db-table-wp_wpo_404_detector.table.gz (42/83/fopen): adding to final database dump
+0056.018 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db.gz: finished writing out complete database file (8601.1 KB)
+0056.118 (0) Total database tables backed up: 21 (backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db.gz, size: 8807660, sha1: 4812654863ab6ab8b4f6775e3bf58767e8effb07, sha256: 907b305b728b84ef1ecb01c844c5f79b871a8701c946e9f76386337402eee5b9)
+0056.127 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-plugins.zip: plugins: This file has already been successfully processed
+0056.128 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-themes.zip: themes: This file has already been successfully processed
+0056.129 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads.zip: uploads: This file has already been successfully processed
+0056.130 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-uploads2.zip: uploads: This file has already been successfully processed
+0056.131 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-others.zip: others: This file has already been successfully processed
+0056.132 (0) backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db.gz: db: This file has not yet been successfully uploaded: will queue
+0056.134 (0) Saving backup history. Total backup size: 672 MB
+0056.138 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0056.143 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0056.145 (0) No remote despatch: user chose no remote backup service
+0056.146 (0) Recording as successfully uploaded: backup_2025-07-09-0513_globalmindsindia_1c99e25a457e-db.gz
+0056.151 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0056.153 (0) Number of backup sets in history: 2; groups (db): 1
+0056.155 (0) Examining (for databases) backup set with group_id=0, nonce=1c99e25a457e, datestamp=1752037984 (Jul 09 2025 05:13:04)
+0056.156 (0) This backup set is the backup set just made, so will not be deleted.
+0056.156 (0) Examining (for databases) backup set with group_id=0, nonce=d9b1ae885cd8, datestamp=1751350620 (Jul 01 2025 06:17:00)
+0056.156 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0056.158 (0) Number of backup sets in history: 2; groups (files): 1
+0056.159 (0) Examining (for files) backup set with nonce=1c99e25a457e, datestamp=1752037984 (Jul 09 2025 05:13:04)
+0056.159 (0) This backup set is the backup set just made, so will not be deleted.
+0056.160 (0) This backup set is the backup set just made, so will not be deleted.
+0056.160 (0) This backup set is the backup set just made, so will not be deleted.
+0056.160 (0) This backup set is the backup set just made, so will not be deleted.
+0056.160 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0056.161 (0) Examining (for files) backup set with nonce=d9b1ae885cd8, datestamp=1751350620 (Jul 01 2025 06:17:00)
+0056.161 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0056.161 (0) Retain: saving new backup history (sets now: 2) and finishing retain operation
+0056.165 (0) Resume backup (1c99e25a457e, 0): finish run
+0056.176 (0) Decremented the semaphore (fd) by 1
+0056.180 (0) Semaphore (fd) unlocked
+0056.182 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0056.190 (0) No email will/can be sent - the user has not configured an email address.
+0056.192 (0) The backup succeeded and is now complete
