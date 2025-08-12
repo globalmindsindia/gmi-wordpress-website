@@ -1,0 +1,60 @@
+======================================
+# WordPress Git Ignore Template
+# ======================================
+ 
+# Ignore WordPress core
+/wp-admin/
+/wp-includes/
+index.php
+license.txt
+readme.html
+wp-activate.php
+wp-blog-header.php
+wp-comments-post.php
+wp-cron.php
+wp-links-opml.php
+wp-load.php
+wp-login.php
+wp-mail.php
+wp-settings.php
+wp-signup.php
+wp-trackback.php
+xmlrpc.php
+ 
+# Ignore default themes
+/wp-content/themes/twenty*/*
+ 
+# Ignore all plugins except custom ones
+# Uncomment below if you want only custom plugin folders
+# /wp-content/plugins/
+# !/wp-content/plugins/your-custom-plugin/
+ 
+# Ignore uploads (large files, user-generated)
+wp-content/uploads/
+ 
+# Ignore cache and backups
+wp-content/cache/
+wp-content/backups/
+*.sql*
+.tar.gz
+*.zip*
+ 
+# Ignore config files with credentials
+wp-config.php
+.env
+ 
+# Ignore Composer / Node vendor folders
+/node_modules/
+/vendor/
+ 
+# Logs
+.log
+debug.log
+ 
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp*
+.swo
+.idea/
+.vscode/
